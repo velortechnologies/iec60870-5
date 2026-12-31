@@ -17,11 +17,8 @@ the complete set of types and instruments required to easily write own client
 or server, including time conversion between Rust and IEC 60870-5 formats.
 
 The crate IS NOT FREE for any commercial or production use. Please refer to
-<https://github.com/roboplc/iec60870-5/blob/main/LICENSE.md> for more
+<https://github.com/velortechnologies/iec60870-5/blob/main/LICENSE.md> for more
 information.
-
-IEC 60870-5 Rust library is a part of the [RoboPLC](https://roboplc.com)
-project.
 
 MSRV: 1.90.0
 

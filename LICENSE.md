@@ -1,6 +1,6 @@
-Copyright Bohemia Automation
+Copyright Velor Technologies
 
-Licensed under the Bohemia Automation License (BAL);
+Licensed under the Velor Technologies License (VTL);
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at:
 
@@ -18,7 +18,7 @@ copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 1. The Software is open-source but not free to use. A license must be purchased
-   from Bohemia Automation for any modifications, commercial or production use
+   from Velor Technologies for any modifications, commercial or production use
    at: https://www.bohemia-automation.com
 
 2. The Software may be used for testing and educational purposes without a
@@ -26,12 +26,12 @@ furnished to do so, subject to the following conditions:
 
 3. If used in a third party product with the license purchased, the third party
    product IEC 60870-5 functionality description/documentation must contain a
-   reference to the software vendor, Bohemia Automation and the effective
+   reference to the software vendor, Velor Technologies and the effective
    license conditions.
 
 4. The software can be included in 3rd party open-source projects with no
    limitations, however the project must contain a reference to the software
-   vendor, Bohemia Automation and follow the effective license conditions for
+   vendor, Velor Technologies and follow the effective license conditions for
    commercial use.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
